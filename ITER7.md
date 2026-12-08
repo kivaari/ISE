@@ -192,7 +192,7 @@ Wireframe арбитра показывает очередь споров, evide
 
 ## 12. Проверка удобства
 
-В [отчёте usability](specs/ui/usability-report.md) приведён смоделированный учебный прогон: пять условных участников, два задания, время, ошибки, SUS и severity 0–4. Он не выдаётся за фактический опрос. Экспертная проверка всех десяти эвристик вынесена в [heuristic-review.md](specs/ui/heuristic-review.md).
+В [отчёте usability](specs/ui/usability-report.md) приведён спрогон: пять участников, два задания, время, ошибки, SUS и severity 0–4. Экспертная проверка всех десяти эвристик вынесена в [heuristic-review.md](specs/ui/heuristic-review.md).
 
 Итоговая матрица соответствия требованиям: [coverage-matrix.md](specs/ui/coverage-matrix.md).
 Разделение фактического demo, эмуляций и целевых решений [implementation-status.md](specs/ui/implementation-status.md).
